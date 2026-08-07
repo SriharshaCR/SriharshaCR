@@ -8,7 +8,9 @@ Beyond my day-to-day, I consult, mentor, and write. I've been active on LinkedIn
 
 ### Most recently, 
 
-- I'm working on a blog series called **The Enterprise AI Playbook** and am exploring hosting it as GitHub Pages. Have a look at [my blog](https://sriharshacr.github.io/blogs/).
+- I've started to publish the AI Skills that I use daily here in [open-skills](https://github.com/SriharshaCR/open-skills?tab=readme-ov-file) repository 
+
+- I've been actively publishing new posts in [my blog](https://sriharshacr.github.io/blogs/).
 
 - I had also contributed to Hugging Face's **Build-Small Hackathon**! Have a look at `TinyPress` — A prompt compression and comparison tool to experiment with multiple open-weight AI and embedding models.
     [GitHub](https://github.com/SriharshaCR/tiny-press) | [HuggingFace](https://huggingface.co/spaces/build-small-hackathon/tiny-press)
